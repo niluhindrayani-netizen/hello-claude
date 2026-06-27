@@ -1,0 +1,9 @@
+{
+  "name": "hello-claude",
+  "version": "1.0.0",
+  "description": "A simple calculator utility — demo project for Claude Code onboarding",
+  "main": "calculator.js",
+  "scripts": {
+    "test": "node calculator.test.js"
+  }
+}
